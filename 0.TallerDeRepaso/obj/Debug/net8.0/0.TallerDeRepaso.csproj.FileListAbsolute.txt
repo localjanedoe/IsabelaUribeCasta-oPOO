@@ -1,0 +1,15 @@
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\bin\Debug\net8.0\0.TallerDeRepaso.exe
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\bin\Debug\net8.0\0.TallerDeRepaso.deps.json
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\bin\Debug\net8.0\0.TallerDeRepaso.runtimeconfig.json
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\bin\Debug\net8.0\0.TallerDeRepaso.dll
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\bin\Debug\net8.0\0.TallerDeRepaso.pdb
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.sourcelink.json
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.dll
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\refint\0.TallerDeRepaso.dll
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.pdb
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\0.TallerDeRepaso.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\POO\0.TallerDeRepaso\obj\Debug\net8.0\ref\0.TallerDeRepaso.dll
