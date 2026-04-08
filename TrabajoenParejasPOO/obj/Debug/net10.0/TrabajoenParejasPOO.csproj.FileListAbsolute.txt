@@ -1,0 +1,15 @@
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\bin\Debug\net10.0\TrabajoenParejasPOO.exe
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\bin\Debug\net10.0\TrabajoenParejasPOO.deps.json
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\bin\Debug\net10.0\TrabajoenParejasPOO.runtimeconfig.json
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\bin\Debug\net10.0\TrabajoenParejasPOO.dll
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\bin\Debug\net10.0\TrabajoenParejasPOO.pdb
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.sourcelink.json
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.dll
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\refint\TrabajoenParejasPOO.dll
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.pdb
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\TrabajoenParejasPOO.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\POO\TrabajoenParejasPOO\obj\Debug\net10.0\ref\TrabajoenParejasPOO.dll

@@ -1,0 +1,15 @@
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\bin\Debug\net10.0\TrabajoIndividualPOO.exe
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\bin\Debug\net10.0\TrabajoIndividualPOO.deps.json
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\bin\Debug\net10.0\TrabajoIndividualPOO.runtimeconfig.json
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\bin\Debug\net10.0\TrabajoIndividualPOO.dll
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\bin\Debug\net10.0\TrabajoIndividualPOO.pdb
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.sourcelink.json
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.dll
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\refint\TrabajoIndividualPOO.dll
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.pdb
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\TrabajoIndividualPOO.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\POO\TrabajoIndividualPOO\obj\Debug\net10.0\ref\TrabajoIndividualPOO.dll

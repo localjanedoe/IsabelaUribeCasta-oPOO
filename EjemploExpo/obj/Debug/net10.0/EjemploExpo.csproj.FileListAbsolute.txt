@@ -1,0 +1,15 @@
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\bin\Debug\net10.0\EjemploExpo.exe
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\bin\Debug\net10.0\EjemploExpo.deps.json
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\bin\Debug\net10.0\EjemploExpo.runtimeconfig.json
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\bin\Debug\net10.0\EjemploExpo.dll
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\bin\Debug\net10.0\EjemploExpo.pdb
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.sourcelink.json
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.dll
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\refint\EjemploExpo.dll
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.pdb
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\EjemploExpo.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\POO\EjemploExpo\obj\Debug\net10.0\ref\EjemploExpo.dll
